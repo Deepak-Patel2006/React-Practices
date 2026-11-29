@@ -4,7 +4,7 @@ import { Myprops } from "../context/Myprops";
 function Cartscreen({ cart }){
   let {Quant,Decre,setCart} = useContext(Myprops);
 
-  const totalPrice = cart.reduce((total, item) => total + item.price, 0);
+  const totalPrice = cart.reduce((total, item) => total + item.cartprice, 0);
 
   let clearCart =(id)=>{
     console.log(id);
@@ -62,7 +62,7 @@ function Cartscreen({ cart }){
 
                   <div className="mt-4 flex items-center justify-between">
                     <h3 className="text-xl font-bold text-gray-900">
-                      ${item.price.toFixed(2)}
+                      ${item.cartprice.toFixed(2)}
                     </h3>
                     <div className="text-gray-900 flex gap-2 font-bold text-xl ">
                       <p

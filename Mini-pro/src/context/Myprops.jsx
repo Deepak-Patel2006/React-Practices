@@ -10,7 +10,7 @@ export const Contextprovider = ({children}) => {
     const Quant = (id)=>{
         setCart((prev)=>{
             return prev.map((val)=>{
-                return val.id === id ? {...val, minquantity: val.minquantity+1, price: val.price*(val.minquantity+1) } : val 
+                return val.id === id ? {...val, minquantity: val.minquantity+1, cartprice: val.price *(val.minquantity+1) } : val 
             });
         });
     };
@@ -24,6 +24,8 @@ export const Contextprovider = ({children}) => {
         })
     }
 
+    console.log(cart);
+    
     return (
         <Myprops.Provider value= {{toggle,setToggle,cart,setCart,Quant,Decre}}>
             {children}

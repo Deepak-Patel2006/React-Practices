@@ -7,7 +7,7 @@ function Product({ product, inCart }) {
 
   let handlecart = ()=>{
     
-    setCart((prev) => [...prev,{...product , stocks:5 , minquantity:1}]);
+    setCart((prev) => [...prev,{...product , stocks:5 , minquantity:1, cartprice: product.price}]);
     
   }
 
