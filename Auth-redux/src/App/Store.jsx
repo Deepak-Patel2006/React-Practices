@@ -1,0 +1,13 @@
+import {configureStore} from '@reduxjs/toolkit'
+import counterReducer from '../features/CounterSlice'
+import usersReducer from '../features/AuthSlice'
+
+export const store = configureStore({
+
+    reducer:{
+        counter: counterReducer,
+        Users: usersReducer,
+    },
+
+});
+
